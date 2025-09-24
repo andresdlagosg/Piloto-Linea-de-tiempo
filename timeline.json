@@ -1,46 +1,18 @@
 {
   "title": {
-    "media": {
-      "text": "Mi Línea de Tiempo Académica"
-    },
     "text": {
-      "headline": "Andrés – Trayectoria Educativa",
-      "text": "Un breve recorrido por mis principales hitos de estudio."
+      "headline": "Mi Vida Académica",
+      "text": "Momentos importantes en mi recorrido educativo."
     }
   },
   "events": [
     {
-      "media": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/School_icon.png",
-        "caption": "Colegio"
-      },
-      "start_date": { "year": "2008" },
-      "text": {
-        "headline": "Graduación de Bachillerato",
-        "text": "Finalicé mis estudios de secundaria en Bogotá."
-      }
+      "start_date": { "year": "2015" },
+      "text": { "headline": "Ingreso a la universidad", "text": "Comencé mis estudios en Psicología Social." }
     },
     {
-      "media": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/University_icon.png",
-        "caption": "Universidad"
-      },
-      "start_date": { "year": "2013" },
-      "text": {
-        "headline": "Inicio de Psicología Social",
-        "text": "Comencé mis estudios universitarios en Psicología Social."
-      }
-    },
-    {
-      "media": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Graduation_icon.png",
-        "caption": "Posgrado"
-      },
-      "start_date": { "year": "2024" },
-      "text": {
-        "headline": "Maestría en curso",
-        "text": "Inicio de maestría complementaria en Psicología Social."
-      }
+      "start_date": { "year": "2019" },
+      "text": { "headline": "Graduación del colegio", "text": "Terminé mis estudios secundarios y obtuve el diploma." }
     }
   ]
 }
